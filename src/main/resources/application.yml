@@ -1,0 +1,15 @@
+micronaut:
+  application:
+    name: demo-micronaut
+
+jpa:
+  default:
+    entity-scan:
+      packages: demo.micronaut
+    datasources:
+      default:
+        url: jdbc:h2:mem:demo
+        driverClassName: org.h2.Driver
+        username: sa
+        password:
+        dialect: H2
